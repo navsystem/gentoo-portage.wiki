@@ -1,8 +1,8 @@
 Это дерево является зеркалом официального дерева, дополненного некоторыми пакетами, используемыми в нашей компании. В данном дереве присутствуют несколько дополнительных профилей, для которых у нас собираются бинарники. Соответствие профилей (задаются с помощью eselect profile list/set <>) бинарникам на ftp (PORTAGE_BINHOST) следующее:
 | *Профиль* | *Бинхост* |
-|ns/workstation/amd64    |         ftp://binhost:binhost@94.137.29.206/amd64-workstation |
-|ns/workstation/x86 |    ftp://binhost:binhost@94.137.29.206/i686-workstation |
-|ns/miniserver  |             ftp://binhost:binhost@94.137.29.206/amd64-miniserver |
+|ns/workstation/amd64    |         ftp://binhost:binhost@94.137.29.206/amd64-workstation http://binhost.rnic55.ru/amd64-workstation |
+|ns/workstation/x86 |    ftp://binhost:binhost@94.137.29.206/i686-workstation http://binhost.rnic55.ru/i686-workstation |
+|ns/miniserver  |             ftp://binhost:binhost@94.137.29.206/amd64-miniserver http://binhost.rnic55.ru/amd64-miniserver |
 
 Не стесняйтесь задавать вопросы и выдвигать предложения.
 Обновляю по мере сил... 
